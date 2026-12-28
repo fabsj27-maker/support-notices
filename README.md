@@ -1,1 +1,6 @@
-# support-notices
+# 지원사업 공고 모음
+
+K-Startup과 기업마당에 공개된 모집 중 공고를 매일 아침 모아 `data/notices.json`에 저장해요.
+
+- 출처: 창업진흥원 K-Startup, 중소벤처기업부 기업마당
+- 신청 전에는 원문 공고를 꼭 확인하세요.
