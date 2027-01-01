@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-31T10:44:52+09:00",
+ "updatedAt": "2027-01-01T10:56:20+09:00",
  "sources": {
   "K-Startup": {
-   "ok": true,
+   "ok": false,
    "count": 93,
    "full": true,
-   "detailLeft": 0
+   "error": "목록이 0건뿐이에요(지난번 93건)"
   },
   "기업마당": {
    "ok": false,
